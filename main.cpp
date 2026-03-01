@@ -250,11 +250,11 @@ void hotel::bill(int r) {
             if (h1.room_no == r) {
                 found = 1;
                 if (r >= 1 && r <= 30)
-                    cout << "Your bill = ₹2000";
+                    cout << "Your bill = Γé╣2000";
                 else if (r >= 31 && r <= 45)
-                    cout << "Your bill = ₹5000";
+                    cout << "Your bill = Γé╣5000";
                 else if (r >= 46 && r <= 50)
-                    cout << "Your bill = ₹7000";
+                    cout << "Your bill = Γé╣7000";
                 break;
             }
         }
